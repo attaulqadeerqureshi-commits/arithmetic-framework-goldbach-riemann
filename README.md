@@ -1,5 +1,7 @@
 # The Arithmetic Framework for the Goldbach Conjecture and the Resolution of the Riemann Hypothesis
 
+[![DOI](https://zenodo.org)](https://doi.org/10.5281/zenodo.24726047)
+
 **Author:** Qureshi Attaulqadeer (Independent Researcher)  
 **Contact:** attaulqadeerqureshi@gmail.com  
 **DOI:** 10.5281/zenodo.24726047
