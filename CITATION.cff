@@ -3,6 +3,7 @@ message: "If you reference this work, please cite it using the metadata below."
 authors:
   - family-names: "Qureshi"
     given-names: "Attaulqadeer"
+    orcid: "https://orcid.org/0009-0001-1791-1359"
 title: "The Arithmetic Framework for the Goldbach Conjecture and the Resolution of the Riemann Hypothesis"
 version: 1.0
 doi: 10.5281/zenodo.24726047
