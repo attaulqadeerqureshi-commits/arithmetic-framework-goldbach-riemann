@@ -28,7 +28,7 @@ If you reference this work, please use the following BibTeX entry:
 ```bibtex
 @misc{qureshi2026arithmetic,
   author       = {Qureshi, Attaulqadeer},
-  title        = {The Mechanics of the Collatz-Tree and the Principle of Complete Manifold Encapsulation},
+  title        = {The Arithmetic Framework for the Goldbach Conjecture and the Resolution of the Riemann Hypothesis},
   year         = {2026},
   month        = {dec},
   publisher    = {Zenodo},
