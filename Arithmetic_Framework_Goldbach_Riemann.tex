@@ -1,4 +1,4 @@
-\documentclass[11pt,a4paper]{article}
+\documentclass[10pt,a4paper]{article}
 \usepackage[utf8]{inputenc}
 \usepackage{amsmath, amssymb, amsfonts}
 \usepackage[margin=1in]{geometry}
@@ -8,7 +8,7 @@
 \author{\textbf{Qureshi Attaulqadeer} \\ 
 Independent Researcher \\ 
 \texttt{attaulqadeerqureshi@gmail.com}}
-\date{\today}
+\date{November 18, 2026}
 
 \begin{document}
 
@@ -94,7 +94,7 @@ The combined cardinality of the upper tiers, $|T_2(x)| + |T_3(x)|$, is $100\%$ d
 
 \subsection*{2.2 Note on the Goldbach Conjecture}
 
-For the Goldbach Conjecture to hold for $p \geq 5$, the set $A_p$ and the set $B_n$ (for every even $3r + 1 < n \leq 3p + 1$) must have at least one element $b_j \in B_n$ that is prime.
+For the Goldbach Conjecture to hold for $p \geq 5$ and the set $A_p$, the set $B_n$ (for every even $3r + 1 < n \leq 3p + 1$) must have at least one element $b_j \in B_n$ that is prime.
 This holds only if the multiplicative potential of $T_1(x)$ is insufficient to render all elements of $B_n$ composite.
 
 Because the purpose of this paper is to introduce the framework governing prime number generation, distribution, and regulation alongside the resolution of the Riemann Hypothesis, a full proof of the Goldbach Conjecture is beyond the scope of this work.
@@ -112,6 +112,7 @@ The scaling exponent $m(x)$ behaves as a direct combinatorial proxy for the crit
     \item[(2)] For $d > \sqrt{x} \rightarrow m < 1/2$. \\ 
     For $d < \sqrt{x} \rightarrow m > 1/2$. \\ 
     For $d = 1 \rightarrow m = 1$ exactly, as $\frac{x}{d} = \frac{x}{1} = x$.
+    For $d = x \rightarrow m = 0$ exactly, as $\frac{x}{d} = \frac{x}{x} = 1$.
 \end{enumerate}
 
 \subsection*{3.1 The Differential Velocity Grid}
@@ -119,11 +120,12 @@ The scaling exponent $m(x)$ behaves as a direct combinatorial proxy for the crit
 The first derivative of the scaling function, $\frac{d}{dx}(x^m) = m x^{m-1}$, splits the infinite horizon into three absolute velocity zones as $x \to \infty$, providing a pure arithmetic foundation that has been largely lost in the modern abstract calculus of the complex plane:
 
 \begin{enumerate}
-    \item[(1)] For $m > 1$, the derivative diverges to infinity, $\lim_{x \to \infty} m x^{m-1} = \infty$. The system represents the domain of Euler's original 1737 product formula:
+    \item[(1)] For $m > 1$, the derivative diverges to infinity, $\lim_{x \to \infty} m x^{m-1} = \infty$. \\
+    The system represents the domain of Euler's original 1737 product formula:
     \[
     \zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p \in \mathbb{P}} \frac{1}{1 - p^{-s}}
     \]
-    \item[(2)] For $m = 1$, the derivative locks exactly at $1$ ($\frac{d}{dx}(x) = 1$), defining the Dirichlet convergence boundary $\operatorname{Re}(s) = 1$.
+    \item[(2)] For $m = 1$, the derivative locks exactly at $1$ ($\frac{d}{dx}(x) = 1$). \\ This defines the Dirichlet convergence boundary $\operatorname{Re}(s) = 1$.
     \item[(3)] For $0 < m < 1$, the exponent $(m - 1)$ becomes negative. \\
     Then $\frac{d}{dx}(x^m) = \frac{m}{x^{1-m}}$, with $\lim_{x \to \infty} \frac{m}{x^{1-m}} = 0$.
 \end{enumerate}
