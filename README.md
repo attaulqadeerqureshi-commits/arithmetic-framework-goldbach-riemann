@@ -1,10 +1,10 @@
 # The Arithmetic Framework for the Goldbach Conjecture and the Resolution of the Riemann Hypothesis
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24726047.svg)](https://doi.org/10.5281/zenodo.24726047)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24734505.svg)](https://doi.org/10.5281/zenodo.24734505)
 
 **Author:** Qureshi Attaulqadeer (Independent Researcher)  
 **Contact:** attaulqadeerqureshi@gmail.com  
-**DOI:** 10.5281/zenodo.24726047
+**DOI:** 10.5281/zenodo.24734505
 
 ---
 
@@ -32,8 +32,8 @@ If you reference this work, please use the following BibTeX entry:
   year         = {2026},
   month        = {dec},
   publisher    = {Zenodo},
-  version      = {v1.0},
-  doi          = {10.5281/zenodo.24726047},
-  url          = {https://doi.org/10.5281/zenodo.24726047}
+  version      = {v1.1},
+  doi          = {10.5281/zenodo.24734505},
+  url          = {https://doi.org/10.5281/zenodo.24734505}
 }
 ```
