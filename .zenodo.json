@@ -1,0 +1,23 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "The Arithmetic Framework for the Goldbach Conjecture and the Resolution of the Riemann Hypothesis",
+  "creators": [
+    {
+      "name": "Qureshi, Attaulqadeer",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-1791-1359"
+    }
+  ],
+  "description": "This paper introduces a structural, local arithmetic framework for analyzing prime number distribution, the Goldbach Conjecture, and the Riemann Hypothesis without relying on continuous analytic approximations. By restricting the domain to odd natural numbers, even integers n >= 12 are partitioned into deterministic intervals bounded by consecutive odd primes, generating finite complemented residue sets. For any macro-horizon x >= 9, the prime landscape is divided into three disjoint tiers demonstrating that primes above sqrt(x) are multiplicatively sterile within [2, x] and that composite generation is governed exclusively by T1(x). To bridge this discrete partitioning to the critical strip (0, 1), we define the scaling exponent function m(x) = 1 - ln(d)/ln(x) and examine its differential velocity grid as x approaches infinity, concluding via Riemann's explicit formula and a structural proof by contradiction anchored at sqrt(x) that all non-trivial zeros of the Riemann zeta function lie on the critical line Re(s) = 1/2.",
+  "keywords": [
+    "Number Theory",
+    "Riemann Hypothesis",
+    "Goldbach Conjecture",
+    "Prime Numbers",
+    "Mathematical Proof",
+    "Discrete Mathematics",
+    "Critical Strip"
+  ],
+  "access_right": "open"
+}
