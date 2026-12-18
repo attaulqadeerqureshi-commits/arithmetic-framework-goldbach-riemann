@@ -29,7 +29,7 @@ If you reference this work, please use the following BibTeX entry:
 ```bibtex
 @misc{qureshi2026arithmetic,
   author       = {Qureshi, Attaulqadeer},
-  title        = {The Arithmetic Framework for the Goldbach Conjecture and the Resolution of the Riemann Hypothesis},
+  title        = {THE UNIVERSAL ARITHMETIC FRAMEWORK AND THE RESOLUTION OF THE RIEMANN HYPOTHESIS},
   year         = {2026},
   month        = {dec},
   publisher    = {Zenodo},
