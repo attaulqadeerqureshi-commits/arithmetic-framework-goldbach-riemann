@@ -6,7 +6,7 @@
 \usepackage{amsthm}
 \usepackage{comment}
 
-\title{\textbf{THE UNIVERSAL ARITHMETIC FRAMEWORK \\AND \\THE RESOLUTION OF THE RIEMANN HYPOTHESIS}}
+\title{\textbf{THE UNIVERSAL ARITHMETIC FRAMEWORK AND THE RESOLUTION OF THE RIEMANN HYPOTHESIS}}
 \author{\textbf{Qureshi Attaulqadeer} \\ 
 Independent Researcher \\ 
 \texttt{attaulqadeerqureshi@gmail.com}}
@@ -15,29 +15,39 @@ Independent Researcher \\
 \begin{document}
 \maketitle
 \begin{abstract}
-While this is my independent manuscript, it came to my knowledge that Hilbert grouped the Riemann Hypothesis and Goldbach's conjecture together under his eighth problem---suggesting that a deeper understanding of Riemann's prime formula would eventually unlock additive prime problems~\cite{Hilbert1900}---though the present work proceeds in the reverse direction.
-The paper begins with the Goldbach Conjecture which introduces the Arithmetic Framework. The Universal Arithmetic Framework is crucial for defining the distribution of prime numbers and the regulation of the real number line for $x \to \infty$. This paves the way for the introduction of the exponent function $m(x)$ next, which maps the Arithmetic Framework to the real part of the critical strip in the complex plane. Continuing onward, we will rigorously establish the universal chaos regulator $\sqrt x$ for the real number line and define the exact exponent value $\operatorname{ACR}$ for it. Next comes the von Koch's inequality which is bi-conditionally linked to the Riemann Hypothesis and we will analyze the error-bound and the prime counting functions here from the basis of the Arithmetic Framework in connection with the non-trivial zero waves in the complex plane. In the final discussion we will make the effort for the resolution of the Riemann $\zeta(s)$ function which will enable us to construct a proof by contradiction that prohibits $\zeta(s)$ from producing any non-trivial zeros off the critical line $\operatorname{Re}(s) = 1/2$.
+The paper begins with the Goldbach Conjecture which introduces the Arithmetic Framework. 
+The Universal Arithmetic Framework is crucial for defining the distribution of prime numbers and the regulation of the real number line for $x \to \infty$. This paves the way for the introduction of the exponent function $m(x)$ next, which maps the Arithmetic Framework to the real part of the critical strip in the complex plane. Continuing onward, we will rigorously establish the universal chaos regulator $\sqrt x$ for the real number line and define the exact exponent value $\operatorname{ACR}$ for it. Next comes the von Koch's inequality which is bi-conditionally linked to the Riemann Hypothesis and we will analyze the error-bound and the prime counting functions here from the basis of the Arithmetic Framework in connection with the non-trivial zero waves in the complex plane. In the final discussion we will make the effort for the resolution of the Riemann $\zeta(s)$ function which will enable us to construct a proof by contradiction that prohibits $\zeta(s)$ from producing any non-trivial zeros off the critical line $\operatorname{Re}(s) = 1/2$. 
 \end{abstract}
 \tableofcontents
 
+\section*{Preface: The Origins of the Prime Numbers}
+
+In the origin, it all started with prime $2$, when $2^2$ produced $4$, it jumped over an odd location which became the prime $3$. Then $2*3 = 6$, $2^3 = 8$ and $3^2 = 9$, so together they jumped over what is now known as the primes $5$ and $7$. And the story moved on until all primes were generated which are infinitely many as first proven by the ancient Greek mathematician Euclid around 300 BCE in his treatise Elements (Book IX, Proposition 20).
+
+While this is my independent manuscript, it came to my knowledge that Hilbert in 1900, grouped the Riemann Hypothesis and the Goldbach Conjecture together under his eighth problem---suggesting that a deeper understanding of Riemann's prime formula would eventually unlock additive prime problems~\cite{Hilbert1900}---though the present work proceeds in the reverse direction.
+
+After the Universal Arithmetic Framework is fully established in this text and properly understood, it will become clear that the Goldbach Conjecture is primarily a multiplicative prime problem, not additive.
+
 \section{The Goldbach Conjecture}
 
-Goldbach's conjecture—that every even integer greater than $2$ can be expressed as the sum of two primes—has remained unproven since its formulation in 1742~\cite{Goldbach1742}.
-In this paper, we bypass analytical approximations entirely by establishing a pure structural, local framework.
-We restrict our universe to the set of odd natural numbers $\mathbb{N}_{\text{odd}}$, thereby neutralizing the operational noise of the even prime $2$. Let $P_{\text{odd}} = \{3, 5, 7, 11, \dots\}$ represent our infinite set of active prime numbers.
-To manage the timeline of even integers without generating an unmanageable blur, we implement a discrete partitioning map that slices infinity into contiguous, manageable fields.
+The assertion that every even integer greater than $2$ can be expressed as the sum of two primes, has remained unproven since its formulation in 1742~\cite{Goldbach1742}.
+This paper, as far in my knowledge, introduces a novel method and a framework unlike anything discovered so far or found in the existing literature regarding the prime numbers theory and architecture. The method does not rely on analytical approximations, instead the framework developed here is pure structural in nature. 
 
 \subsection{The Localized Partitioning}
 
-Let $r$ and $p$ be two consecutive prime numbers in $P_{\text{odd}}$. The infinite timeline of even integers $n \geq 12$ can be uniquely and exhaustively partitioned into distinct, non-overlapping intervals of the form:
-\[
-3r + 1 < n \leq 3p + 1
-\]
-By anchoring each interval to the triple-product boundary of consecutive primes, we ensure that for any target even integer $n$, the pool of prime waves capable of structurally altering the underlying coordinate fields is closed, finite, and perfectly deterministic.
+Because $2$ maintains the even symmetry within $\mathbb{N}$, it can be excluded from our system and all even numbers will become invisible. Hence restricting the framework to the set of odd natural numbers $\mathbb{N}_{\text{odd}}$, simplifies the methodology and the techniques applied.
+Let $P_{\text{odd}} = \{3, 5, 7, 11, \dots\}$ represent the infinite set of all odd prime numbers.
+
+For every prime $p \geq5$, we introduce the set $A_p$ with $r$ and $p$ the two final consecutive primes:
 \[
 A_p = \{q \in P_{\text{odd}} \mid 3 \leq q \leq p\} = \{3, 5, 7, 11, \dots, r, p\} = \{q_1, q_2, q_3, q_4, \dots\}
 \]
-defines the finite set of odd prime numbers including the last two consecutive primes r and p. For a given target even integer $n$ in the localized window, we construct the complemented coordinate track $B_n$ as the set of shifted residues:
+Then for all even integers $n \geq 12$, a unique, distinct and non-overlapping partitioning is applied. The continuously forward sliding horizon ensures that every even $n \to \infty$ is accounted for:
+\[
+3r + 1 < n \leq 3p + 1
+\]
+
+The complementary sets $B_n$ = $\{B_n \mid 3r + 1 < n \leq 3p + 1\}$ to every set $A_p$ are defined as follows:
 \[
 B_n = \{n - q_j \mid q_j \in A_p\} = \{n - 3, n - 5, n - 7, n - 11, \dots\} = \{b_1, b_2, b_3, b_4, \dots\}   
 \]
@@ -59,13 +69,15 @@ $A_{23} = \{3, 5, 7, 11, 13, 17, 19, 23\} = \{q_1, q_2, q_3, q_4, q_5, q_6, q_7,
 $B_{68} = \{65, 63, 61, 57, 55, 51, 49, 45\} = \{b_1, b_2, b_3, b_4, b_5, b_6, b_7, b_8\} \rightarrow \text{1 prime: } b_3 + q_3 = 61 + 7 = 68$.
 
 \section{The Arithmetic Partitioning Framework for the Goldbach Conjecture}
-
-Let $\mathbb{R}$ denote the set of real numbers and $\mathbb{P}$ denote the set of all prime numbers. For any macro-horizon coordinate $x$, $x \geq 9$, we partition the active prime landscape into three disjoint, deterministic structural tiers:
+\label{three-tiers}
+Let $\mathbb{R}$ denote the set of real numbers and $\mathbb{P}$ denote the set of all prime numbers. Then for $x \geq 9$, we partition the number line into three disjoint, deterministic structural tiers:
 \begin{align*}
 T_1(x) &= \{p \in \mathbb{P} \mid 3 \leq p \leq \sqrt{x}\} \\
 T_2(x) &= \{p \in \mathbb{P} \mid \sqrt{x} < p \leq x/3\} \\
 T_3(x) &= \{p \in \mathbb{P} \mid x/3 < p \leq x\}
 \end{align*}
+(Note that $T_2(x)$ will initially be empty for $x<15$.)
+
 We introduce the exponent function $m(x)$ here for the Arithmetic Partitioning Framework:
 \begin{align*}
 T_1(x) :& \quad 3 \leq \ p \leq \sqrt{x} = x^{1/2} \quad \Rightarrow x^m = 3 \quad \Rightarrow m(x) = \frac{\ln 3}{\ln x} \\
@@ -81,9 +93,11 @@ T_3(x) :& \quad \frac{x}{3} < p \leq x \quad\text{or}\quad x^{1 - \frac{\ln 3}{\
 The primes residing in the upper tiers $\operatorname{T_2}(x)$ and $\operatorname{T_3}(x)$ are multiplicatively sterile within the domain $]\sqrt x, x]$. That is, for any $p_i$, $p_j$ $\in T_2 \cup T_3$, the product satisfies $p_i \cdot p_j > x$.
 Consequently, all composite numbers up to the macro-horizon $x$ are generated by the primes of the low-tier $\operatorname{T_1}(x)$. The combined cardinality of the upper tiers, $|T_2(x)| + |T_3(x)|$, is $100\%$ deterministic and locked rigidly by the \textit{multiplicative-potential} outreach of $\operatorname{T_1}(x)$.
 
-\subsection{Note on the Goldbach Conjecture and the Infinitude of Primes}
+\subsection{A few Notes}
 
 For the Goldbach Conjecture to hold for $p \geq 5$ and the set $\operatorname{A_p}$, the set $\operatorname{B_n}$ for every even $3r + 1 < n \leq 3p + 1$ must have at least one element $b_j \in B_n$ that is prime. This holds only if the \textit{multiplicative-potential} of $\operatorname{T_1}(x)$ is insufficient to render all elements of $\operatorname{B_n}$ composite (which will simultaneously establish the infinitude of primes; additionally, the insufficiency of $\operatorname{T_1}(x)$ to composite the entire odd range of $]\sqrt(x), x]$ also guaranties the infinitude of the prime numbers).
+
+Also note that in this text the term 'insufficient' applies to the \textit{multiplicative-potential} of the proper set $\operatorname{T_1}(x)$, while the terms 'deficit' and 'surplus', further ahead in the text, apply to the improper set $\operatorname{T_1}(x)$ when $\operatorname{ACR} \neq 1/2$.
 
 \textsc{To not obscure the purpose of this paper: the introduction of the arithmetic framework alongside the resolution of the Riemann Hypothesis, a full proof of the Goldbach Conjecture is not required here. The remainder of the text is self-sufficient and will continue independently.}
 
@@ -107,27 +121,31 @@ This parameterization maps multiplicative divisors onto $[0, 1]$ with exact symm
     For $d = 1 \quad\rightarrow m(x) = 1$ exactly, as $\frac{x}{d} = \frac{x}{1} = x$.
 \end{enumerate}
 Consider the geometric reflection symmetry of Riemann's functional equation at the critical strip, \(\xi(s) = \xi(1 - s)\)~\cite{Riemann1859}. Limiting to the real part $m(x) = Re(s)$ only; for divisor $d$ and fraction $x/d$, the exponent function $m(x)$ reflects the same symmetry within the Arithmetic Framework:
-\[m(x) = \frac{\ln d}{\ln x} \quad\text{ and }\quad m(x) = 1 - \frac{\ln d}{\ln x}\]
+\[
+m(x) = \frac{\ln d}{\ln x} \quad\text{ and }\quad m(x) = 1 - \frac{\ln d}{\ln x}
+\]
 
 \subsection{The Differential Velocity Grid}
-
-The first derivative of the scaling function, $\frac{d}{dx}(x^m) = m x^{m-1}$, partitions the growth behavior into three distinct asymptotic velocity regimes as $x \to \infty$:
+Let's observe three domains for the first derivative $\frac{d}{dx}(x^m) = m x^{m-1}$ as $x \to \infty$:
 \begin{enumerate}
     \item[(1)] 
-    For $m > 1$ (corresponding to $d < 1$, beyond the horizon $x$), the scaling rate diverges: \\$\lim_{x \to \infty}$ $m x^{m-1} = \infty$. This super-linear regime sits above the linear boundary analogous to the convergence domain $\operatorname{Re}(s) > 1$ of Euler's original 1737~\cite{Euler1737} product formula:
-    \[    \zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p \in \mathbb{P}} \frac{1}{(1 - p^{-s})}\]
-    Euler originally proved this identity for real numbers \(s > 1\), where both the series and the infinite product converge. \(n\) runs through all natural numbers (\(1, 2, 3, 4, \dots\)), and \(p\) runs through all prime numbers (\(2, 3, 5, 7, \dots\)).
+    For $d < 1 \rightarrow m(x) > 1$ (beyond the horizon $x$) and $\lim_{x \to \infty}$ $m x^{m-1} = \infty$. This super-linear regime sits above the linear boundary.
+    This also represents Euler's original 1737 product formula domain~\cite{Euler1737} (though that was not related to the first derivative being explored here):
+    \[    
+    \zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p \in \mathbb{P}} \frac{1}{(1 - p^{-s})}
+    \]
+    Euler originally proved this identity for real numbers \(s > 1\) (or equally \(m > 1\)), where both the series and the infinite product converge; \(n\) runs through all natural numbers (\(1, 2, 3, 4, \dots\)), and \(p\) runs through all prime numbers (\(2, 3, 5, 7, \dots\)).
     \item[(2)] 
     For $m = 1$, the derivative locks identically at $1$ ($\frac{d}{dx}(x) = 1$), marking the linear threshold corresponding to the boundary line $\operatorname{Re}(s) = 1$.
     \item[(3)] 
-    For $0 < m < 1$, the exponent $(m - 1)$ is negative, giving $\frac{d}{dx}(x^m) = \frac{m}{x^{1-m}}$ with $\lim_{x \to \infty} \frac{m}{x^{1-m}} = 0$. Within this sub-linear strip, $m = 1/2$ marks the unique symmetric decay rate $\frac{1}{2\sqrt{x}}$ ($1 - m = m = 1/2$), balancing the faster decay to the left ($0 < m < 1/2$) against the slower decay to the right ($1/2 < m < 1$), and coinciding with the self-dual regulation boundary $d = \sqrt{x}$.
+    For $0 < m < 1$, the exponent $(m - 1)$ is negative, giving $\frac{d}{dx}(x^m) = \frac{m}{x^{1-m}}$ with $\lim_{x \to \infty} \frac{m}{x^{1-m}} = 0$. Within this sub-linear strip, $m = 1 - m = 1/2$ achieves the unique symmetric decay rate $\frac{1}{2\sqrt{x}}$, balancing the faster decay to the left ($0 < m < 1/2$) against the slower decay to the right ($1/2 < m < 1$).
 \end{enumerate}
 
 \section{The Universal Arithmetic Chaos Regulator $\sqrt x$}
 \label{sqrtx}
 The Universal Arithmetic Framework establishes that the primes of the tier $\operatorname{T_1}(x)$ govern the generation, distribution, and regulation of all primes and composites greater than $\sqrt{x}$ up to $x$ inclusive, $]\sqrt(x), x]$, by means of the \textit{multiplicative-potential} of $\operatorname{T_1}(x)$, which locks the chaos regulation of the real number line exactly and solely at $\sqrt{x}$. In other words, the rule is universal over the real number line with $\sqrt{x}$ trailing behind $x$ as it increases towards infinity, $x \to \infty$.
 
-The exact exponent value of $\operatorname{ACR}$ (Arithmetic Chaos Regulation) will be as defined in section \ref{exponent}, the geometric reflection symmetry, when the divisor d becomes the self-duality node $d = \sqrt x$:
+The exact exponent value of $\operatorname{ACR}$ (Arithmetic Chaos Regulation) will be as defined in section \ref{exponent}, the geometric reflection symmetry, when the divisor d becomes the self-duality node $d = \sqrt x$: 
 \[
 \textbf{ACR} = \frac{\ln \sqrt x}{\ln x} = 1 - \frac{\ln \sqrt x}{\ln x} = \frac{1}{2}
 \]
@@ -141,7 +159,9 @@ Consider $11^2 = 121$. Then $121^{ACR} = 121^{0.4999} \approx 10.9947 < 11$. In 
 Similarly, $\operatorname{ACR} = 1 - 0.4999 = 0.5001$ will result in an improper surplus $\operatorname{T_1}(x) = \{3, 5, 7, 11, 13\}$ when $121^{ACR} = 121^{0.5001} \approx 11.0053 > 11$. 
 Therefore, the proper set $\operatorname{T_1}(x) = \{3, 5, 7, 11\}$ can only be achieved when the arithmetic chaos regulation happens for the exact exponent value of $\operatorname{ACR} = 0.5$.
 
-As a structural analogue to the real part of the complex plane, this can be understood as a deviation from $\operatorname{R}(x) = 0.5$ that introduces an input-error in the Riemann $\zeta(s)$ function when $s = 0.5 \pm a + i\gamma$ and $0 < a < 0.5$. The wave connected with this output of $\zeta(s)$ will have a misalignment over the summation with other waves. As a result that $\pi(x)$ will deviate too far from the average $\operatorname{Li}(x)$. (This discussion and the result here will be the topic of the next sections.)
+As a structural analogue to the real part of the complex plane, this can be understood as a deviation from $\operatorname{R}(x) = 0.5$ that introduces an input-error in the Riemann $\zeta(s)$ function when $s = 0.5 \pm a + i\gamma$ and $0 < a < 0.5$. The wave connected with this output of $\zeta(s)$ will have a misalignment over the summation with other waves. As a result that $\pi(x)$ will deviate too far from the average $\operatorname{Li}(x)$. 
+
+(This discussion and the result here will be the topic of the next sections.)
 
 \section{The von Koch's Inequality and the Prime Counting Functions}
 \label{error-bound}
@@ -173,7 +193,8 @@ Riemann introduced his famous prime-counting function $\operatorname{R}(x)$ righ
 \[
 R(x)=\sum _{n=1}^{\infty }\frac{\mu (n)}{n}\ Li(x) \!\left(x^{1/n}\right)
 \]
-Unlike the $\operatorname{Li}(x)$ curve that systematically overestimates \(\pi(x)\), the practical purpose is that Riemann's $\operatorname{R}(x)$ acts as a smoothed, non-oscillating centerline around which \(\pi(x)\) oscillates. Riemann found the exact curve where $\pi(x) < R(x)$ and $\pi(x) > R(x)$ happen 50\% / 50\% of the time—so that $\operatorname{R}(x)$ maintains a zero net drift over $\pi(x)$. \\
+Unlike the $\operatorname{Li}(x)$ curve that systematically overestimates \(\pi(x)\), the practical purpose is that Riemann's $\operatorname{R}(x)$ acts as a smoothed, non-oscillating centerline around which \(\pi(x)\) oscillates. Riemann found the exact curve where $\pi(x) < R(x)$ and $\pi(x) > R(x)$ happen 50\% / 50\% of the time—so that $\operatorname{R}(x)$ maintains a zero net drift over $\pi(x)$.
+
 It must be stated that despite the practical advantage of $\operatorname{R}(x)$ over $\operatorname{Li}(x)$, the von Koch's inequality and the error-bound remain equally valid for the Riemann R-function.
 
 Right beside $\operatorname{R}(x)$, Riemann wrote down his exact formula for \(\pi(x)\) as \(R(x)\) minus a sum of oscillating waves over every non-trivial zeta zero \(\rho \): 
@@ -241,15 +262,14 @@ If \(\zeta(s)\) hypothetically produced a non-trivial zero off the critical line
 \end{itemize}
 
 \textsc{Conclusion:}
-
-Because the Riemann \(\zeta(s)\) function is an established mathematical entity, it can not produce a solution-output containing an error in it. That is to say: for the wrong input on the critical line and an error-input elsewhere within the critical strip, there will be no solution (a zero).
+\textbf{Because the Riemann \(\zeta(s)\) function is an established mathematical entity, it can not produce a solution-output containing an error in it. That is to say: for the wrong input on the critical line and an error-input elsewhere within the critical strip, there will be no solution (a zero).}
 
 \subsection{The Final Proof}
 We now have all the ingredients to deliver the ultimate proof for the Riemann Hypothesis, albeit a second time.
 \begin{proof}
 \textit{Suppose a hypothetical non-trivial zero $\zeta(\rho) = 0$ with $Re(\rho) = 1/2 \pm a$ and $0<a<1/2$, is produced by the Riemann $\zeta(s)$ function.}
 
-\textit{\textbf{This will violate the universal arithmetic chaos regulation at $\sqrt{x}$ of section \ref{sqrtx} and will introduce an error-input in the $\zeta(\rho)$ function as established in the example of section \ref{example}, contradicting the conclusion of section \ref{rzeta} that the solution-output of \(\zeta(\rho)\) must be error-free.}}
+\textit{This will violate the universal arithmetic chaos regulation at $\sqrt{x}$ of section \ref{sqrtx} and will introduce an error-input in the $\zeta(\rho)$ function as established in the example of section \ref{example}, contradicting the conclusion of section \ref{rzeta} that the solution-output of \(\zeta(\rho)\) must be error-free.}
 
 \textit{This prohibits the Riemann $\zeta(s)$ function from producing any non-trivial zeros off the critical line $Re(s) = 1/2$, corresponding with the exponent value $ACR = 1/2$ of the arithmetic chaos regulation.
 Therefore, for all the interesting solutions $\zeta(\rho) = 0$ to exist, all non-trivial zeros $\rho$ must lie exactly on the critical line $Re(s) = 1/2$.}
